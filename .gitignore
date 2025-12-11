@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Excel files (except templates if any)
+*.xlsx
+*.xlsm
+*.xlsb
+*.xltx
+*.xltm
+*.xls
+*.xlt
+
+# Temporary files
+*.tmp
+*.temp
+*~.tmp
+*.log
+
+# Screenshots
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Configuration files with sensitive information
+# Keep config.ini in git but make sure it doesn't contain secrets
+# config.ini
+
+# PyInstaller build files
+build/
+dist/
+*.spec
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Virtual environments
+venv/
+.venv/
+*.venv/
+
+# Windows
+Thumbs.db
+.DS_Store
+
+# Chinese named folders (if not needed for git)
+五金单/
+板材清单生成器/
+门板单/
